@@ -1,0 +1,78 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "UITAP" [ref=e3] [cursor=pointer]:
+      - /url: /
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "Home" [ref=e7] [cursor=pointer]:
+          - /url: /home
+      - listitem [ref=e8]:
+        - link "Resources" [ref=e9] [cursor=pointer]:
+          - /url: /resources
+  - generic [ref=e11]:
+    - heading "Auto Wait" [level=3] [ref=e12]
+    - paragraph [ref=e13]: Before clicking an element or entering text we may need to wait until the element becomes interactable.
+    - heading "Scenario" [level=4] [ref=e14]
+    - list [ref=e15]:
+      - listitem [ref=e16]: Choose an element type from the combobox.
+      - listitem [ref=e17]: Check the checkboxes to set the element's properties.
+      - listitem [ref=e18]: Then click one of the Apply buttons to immediately apply the settings and restore interactable state of the element after a delay.
+      - listitem [ref=e19]: Interact with the element in the Playground section (click, select item, enter text).
+      - listitem [ref=e20]: Observe the status messages.
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - heading "Settings" [level=4] [ref=e23]
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: "Choose an element type:"
+            - combobox "Choose an element type:" [ref=e27]:
+              - option "Button"
+              - option "Input"
+              - option "Textarea"
+              - option "Select"
+              - option "Label" [selected]
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - checkbox "Visible" [checked] [ref=e30]
+                - generic [ref=e31]: Visible
+              - listitem [ref=e32]:
+                - checkbox "Enabled" [checked] [ref=e33]
+                - generic [ref=e34]: Enabled
+              - listitem [ref=e35]:
+                - checkbox "Editable" [checked] [ref=e36]
+                - generic [ref=e37]: Editable
+              - listitem [ref=e38]:
+                - checkbox "On Top" [checked] [ref=e39]
+                - generic [ref=e40]: On Top
+              - listitem [ref=e41]:
+                - checkbox "Non Zero Size" [checked] [ref=e42]
+                - generic [ref=e43]: Non Zero Size
+          - button "Apply 3s" [ref=e44] [cursor=pointer]
+          - button "Apply 5s" [ref=e45] [cursor=pointer]
+          - button "Apply 10s" [ref=e46] [cursor=pointer]
+      - generic [ref=e47]:
+        - heading "Playground" [level=4] [ref=e48]
+        - generic [ref=e50]: This is a Label
+  - contentinfo [ref=e52]:
+    - generic [ref=e53]:
+      - generic [ref=e56]:
+        - link "Fork the website on GitHub" [ref=e57] [cursor=pointer]:
+          - /url: https://github.com/inflectra/ui-test-automation-playground
+        - text: .
+      - generic [ref=e58]:
+        - text: Supported by
+        - link "Rapise" [ref=e59] [cursor=pointer]:
+          - /url: https://www.inflectra.com/Rapise/
+        - text: test automation team. Copyright © 2020 - 2026
+        - link "Inflectra Corporation" [ref=e60] [cursor=pointer]:
+          - /url: https://www.inflectra.com/
+        - text: .
+    - generic [ref=e61]:
+      - text: This work is licensed under the
+      - link "Apache License 2.0" [ref=e62] [cursor=pointer]:
+        - /url: https://www.apache.org/licenses/LICENSE-2.0
+      - text: .
+```
